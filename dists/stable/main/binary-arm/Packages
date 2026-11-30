@@ -1,5 +1,5 @@
 Package: keyguard-android-gpg-agent
-Version: 3.10.0
+Version: 3.11.0
 Architecture: arm
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1176
@@ -9,15 +9,15 @@ Depends: gnupg
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone GPG agent bridge for Keyguard on Android/Termux.
  It forwards GnuPG agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-arm/keyguard-android-gpg-agent_3.10.0_arm.deb
+Filename: dists/stable/main/binary-arm/keyguard-android-gpg-agent_3.11.0_arm.deb
 Size: 614620
-MD5Sum: 26d2e90134f52b66c95ea652133f986f
-SHA1: f4da576789dc03c9ffca61d132a64856dcf98f24
-SHA256: 65df9d5ec92d1f554abeb9042cf9d11d5589bbbc09d5cd528d198fe5c2aa2d5c
-SHA512: d0bd078c492037dc6370fece5205bfe0fad6b0620fb78bb06133e01ae91d4bbbcea414c265c380a6194f3caf1f3a955e17cea0980d7ef852ff6a4ea47d256509
+MD5Sum: 2c8dac358d9e0e998d896e56a90dac7f
+SHA1: fd529c4acb084d81b6084361384ebb8b1b8eb134
+SHA256: c63ed1d76ed8b53baff527b502e98a78b5d557d14300375c9b82492afffcec1c
+SHA512: 31ee1baf0d6a157e5b6bc4cd39c4cbd4adac0345d45c838115b9e7e4316c5e7c4417ad4622b9eb51890a68080745e1e2cc4fb5d5ec52c63879f2e53690b35ab2
 
 Package: keyguard-android-ssh-agent
-Version: 3.10.0
+Version: 3.11.0
 Architecture: arm
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1061
@@ -26,10 +26,10 @@ Priority: optional
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone SSH agent bridge for Keyguard on Android/Termux.
  It forwards SSH agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-arm/keyguard-android-ssh-agent_3.10.0_arm.deb
-Size: 553216
-MD5Sum: 9bc66af1ef8c5ba3c699dd169db806d3
-SHA1: 6fcfdd79cff898a58dcd57a957656f05704e6f58
-SHA256: acf1ebf3e5f9584b60d41c13b10703bdb83e23ca55dcb0ed412af9c55f97bd42
-SHA512: 19f1397f46b8bcac3783cf6360290dcdb09ce8d072b3e1ec09f2167b0fc25b319dd81cf05cc7d3c3e241523bfe56c2daff1109533fffc6a6b493004fa0cff415
+Filename: dists/stable/main/binary-arm/keyguard-android-ssh-agent_3.11.0_arm.deb
+Size: 553260
+MD5Sum: 907d4f5105281c825b4bc985acd23052
+SHA1: b4a14a7e12ce9217bacc6860fcdd364a8b097a2e
+SHA256: 28d80944ed8df05a66c2ecd46a61ff6582737f78d974cbd669ce5925b432ae62
+SHA512: 6af337d76cca05efb4a9e68ac4c1852f3eeb749a7076090f92ee363abf2b22a2e3b7c39440b34c2bfa886abe20004f692bc67d252c700a431f6bfe3d95b8da75
 
