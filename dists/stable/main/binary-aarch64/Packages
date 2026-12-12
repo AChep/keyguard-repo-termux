@@ -1,5 +1,5 @@
 Package: keyguard-android-gpg-agent
-Version: 3.13.0
+Version: 3.14.0
 Architecture: aarch64
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1698
@@ -9,15 +9,15 @@ Depends: gnupg
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone GPG agent bridge for Keyguard on Android/Termux.
  It forwards GnuPG agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-aarch64/keyguard-android-gpg-agent_3.13.0_aarch64.deb
-Size: 613576
-MD5Sum: 62d35b935e3e9e8e3060b4aa3d30b69c
-SHA1: 3bc1618448decfd7df0744f75f59e5e0f74282df
-SHA256: d9bac25b94e9822eae7f3f3d5d49b84a2b4311803d4298b65f17e5616b819df1
-SHA512: 81aa236b7526c0b2ca654b8c4b9b3ac2ce0a581555ba0e026e4a002db53ce9bb7b9ae38528c8e777f59e45482d5032c55e304693319a070e27c75bfa92c3d97a
+Filename: dists/stable/main/binary-aarch64/keyguard-android-gpg-agent_3.14.0_aarch64.deb
+Size: 613156
+MD5Sum: 3a3d1e2867fdd900d80cf321b42eb1bb
+SHA1: 36c28b66ea021218911b8f0640a8dee4fa3e0eb9
+SHA256: 76be6b942f7c1a73d89a755f3190d0ec73b96593550e6d72119b89d5954448e2
+SHA512: 34eeddc222d3308cad234980546c91076a9e28c90659e96fe427416b1905b008f62ef3860d2cc5c790f414b3e6206168a9d87fa7e02bd74e15b4a978060a95b8
 
 Package: keyguard-android-ssh-agent
-Version: 3.13.0
+Version: 3.14.0
 Architecture: aarch64
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1524
@@ -26,10 +26,10 @@ Priority: optional
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone SSH agent bridge for Keyguard on Android/Termux.
  It forwards SSH agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-aarch64/keyguard-android-ssh-agent_3.13.0_aarch64.deb
-Size: 553032
-MD5Sum: 115e63e1b3ed67b017293c29bb2e86d9
-SHA1: 7d0f39c5d840f34cda5323a53401e8fe63f3e672
-SHA256: 1d508b275e786267d6aeef8e4dc8bcb563e9d9574f3c062f261c0bfb196089e4
-SHA512: 3d99c9824d06cfeb27b26cc5d78097da7bf2bd77023fea08c43e82fa9de8dfe56f66fece9f25ab67035feb185df997648279bd2ddf3dbb313ee87ac06cc47790
+Filename: dists/stable/main/binary-aarch64/keyguard-android-ssh-agent_3.14.0_aarch64.deb
+Size: 553884
+MD5Sum: f5f790a55366b647dee65fa87a1af8eb
+SHA1: 9fb96d63cf7d3f9dc2ce1a456a796f57251a165a
+SHA256: 42d4acfdf305644df6fda604a97b20fee201b653b48e8d2ba13931a417d3dfac
+SHA512: f1764e2dc30e7b44dc2bdc7efd32b08c57148f4e1cc1ebb0e56d0113a942b958e5f64ce752fe81b21467747e451d49dbf790a44c280b222630dfd94ba949eba0
 
