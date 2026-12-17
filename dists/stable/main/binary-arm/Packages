@@ -1,5 +1,5 @@
 Package: keyguard-android-gpg-agent
-Version: 3.14.0
+Version: 3.15.0
 Architecture: arm
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1176
@@ -9,15 +9,15 @@ Depends: gnupg
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone GPG agent bridge for Keyguard on Android/Termux.
  It forwards GnuPG agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-arm/keyguard-android-gpg-agent_3.14.0_arm.deb
-Size: 614744
-MD5Sum: 6fdc9c7b8698edf7b360e77a18f436c0
-SHA1: 455d33e8eb682395686cfd35e51688ba4966d4ea
-SHA256: dc134c9e030244fce96869ded673d673f83b06f42179784ef0c492965d2b0c14
-SHA512: 931df3b6b43867d82cc3ccf79ba439e1ec222e104f388c5009a84ee8bbabc62d12f75824993753387c525b51ea0c658289c5a0ecd04a4815b76ae4ae7278c80b
+Filename: dists/stable/main/binary-arm/keyguard-android-gpg-agent_3.15.0_arm.deb
+Size: 614760
+MD5Sum: 95d5b2f3c2ff707f03835f8401652681
+SHA1: 3f85d0f9f2a2f2cde2089b65f44e31c8086a3a8e
+SHA256: a04208fdc1a9f86d38a761c1fad0f054b1ad1d7e38c00bc34c540a9288d3adb2
+SHA512: 7b05a6ac03c2ae0360db317185b28f4a54556299b3f2227c52d27cb25e627a6d3f454cd9cc2e874204930d12584907f000d0e15fc61e5f736dedd30bc5028312
 
 Package: keyguard-android-ssh-agent
-Version: 3.14.0
+Version: 3.15.0
 Architecture: arm
 Maintainer: Artem Chepurnyi <mail@artemchep.com>
 Installed-Size: 1061
@@ -26,10 +26,10 @@ Priority: optional
 Homepage: https://github.com/AChep/keyguard-app
 Description: Standalone SSH agent bridge for Keyguard on Android/Termux.
  It forwards SSH agent requests from Termux to the Keyguard app.
-Filename: dists/stable/main/binary-arm/keyguard-android-ssh-agent_3.14.0_arm.deb
-Size: 553188
-MD5Sum: 74a9a2a2f971af35079e09ba1bb4ea02
-SHA1: ab297824053e381dcfd4fa93a36d110b5751061c
-SHA256: dba5e4c93d69d79e6bdaf57b40ac5423948a76fb3fde7a5b1abf622cc7ce9186
-SHA512: 0255868e76dd224d4dda42a45117de9b298f6403504d2b82730184be1bf57fbe419a93fb3155be7c043120ebe30c39e7c66ca558fc57dc9ff884161b7d793375
+Filename: dists/stable/main/binary-arm/keyguard-android-ssh-agent_3.15.0_arm.deb
+Size: 553316
+MD5Sum: 9861cb24be05a310e63234fe997243fa
+SHA1: 09632a4ad3984cc9a03a42171c88be994a96a4c9
+SHA256: 4c1f9e1e9af15ab74c3efb161dcfdd994471376174ad3076045f3fdb46510f04
+SHA512: 0b7f29375f05109769153fda0146344873924a3c15542a5f94ce88bca4fa43434e1d6cbad5c41be032ed6b97dcfb5efe6b880e0ad02d85aa9592fafef62b05b3
 
